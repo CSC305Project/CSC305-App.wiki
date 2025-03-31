@@ -13,7 +13,7 @@ Check Mate is a financial application meant to help users make smart financial d
 * AI tool to make spending decisions easier on people
 * Scan a user's purchase which will give them a decision and suggestion on whether it's a smart purchase or not.
 
-##Technologies
-* Flutter Flow
-*Firebase
-*Fire Store
+## Technologies
+*  Flutter Flow
+* Firebase
+* Fire Store
