@@ -18,4 +18,4 @@ Displaying the layout of different pages on Check Mate
 * **Sign up/Login**
 
 
-![image](https://github.com/user-attachments/assets/5e8c403c-1c88-4312-b8e8-0ebbb183432e)
+<img width="529" alt="image" src="https://github.com/user-attachments/assets/7549737f-85ad-45f1-88c8-0fc0d5fcfcd1" />
