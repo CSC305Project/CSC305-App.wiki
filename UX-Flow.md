@@ -30,5 +30,5 @@ Displaying the layout of different pages on Check Mate
 * **DashBoard**
 
 
-![image](https://github.com/user-attachments/assets/8711513a-df0e-4ab1-882a-879c6087a1a0)
+<img width="197" alt="dash_board" src="https://github.com/user-attachments/assets/2c7897ad-a241-49be-8be3-e7523b43db67" />
 
