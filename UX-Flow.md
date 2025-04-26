@@ -18,13 +18,13 @@ Displaying the layout of different pages on Check Mate
 * **Sign up/Login**
 
 
-<img width="529" alt="image" src="https://github.com/user-attachments/assets/7549737f-85ad-45f1-88c8-0fc0d5fcfcd1" />
+<img width="177" alt="image" src="https://github.com/user-attachments/assets/449f0c88-2446-440b-8142-3a40356d1853" />
 
 
 * **OnBoarding**
 
 
-<img width="529" alt="image" src="https://github.com/user-attachments/assets/e91ea45a-ed4e-4de7-9ac7-90b33ea0fb51" />
+<img width="179" alt="image" src="https://github.com/user-attachments/assets/fd47295d-64a9-4aff-bb4d-25a02d538f9c" />
 
 
 * **DashBoard**
