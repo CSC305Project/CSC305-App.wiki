@@ -6,6 +6,5 @@ The Purpose of UX Flow is how every widget, page, component, and feature interac
 
 ## Wireframes
 Displaying the layout of different pages on Check Mate
-
-[Figma](file:///C:/Users/rgbol/Downloads/Untitled%20document%20(2).pdf)
+![image](https://github.com/user-attachments/assets/cedebf2a-9cb3-4c2a-8119-f51fd06653d2)
 
