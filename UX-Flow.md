@@ -19,3 +19,16 @@ Displaying the layout of different pages on Check Mate
 
 
 <img width="529" alt="image" src="https://github.com/user-attachments/assets/7549737f-85ad-45f1-88c8-0fc0d5fcfcd1" />
+
+
+* **OnBoarding**
+
+
+<img width="529" alt="image" src="https://github.com/user-attachments/assets/e91ea45a-ed4e-4de7-9ac7-90b33ea0fb51" />
+
+
+* **DashBoard**
+
+
+![image](https://github.com/user-attachments/assets/8711513a-df0e-4ab1-882a-879c6087a1a0)
+
