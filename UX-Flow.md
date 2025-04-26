@@ -64,3 +64,15 @@ Displaying the layout of different pages on Check Mate
 
 
 
+## App Screen Flow
+The App Screen Flow lets us visualize exactly how each page connects and interacts with each other. We are shown the steps taken to get from one page to another. They Start at the Home screen which then takes them to the sign up/ login screen. Take will take them to dashboard, and there they can navigate to every other feature. 
+
+
+<img width="733" alt="image" src="https://github.com/user-attachments/assets/29179e52-9e76-4264-b9bf-48f92f95fc0d" />
+
+<img width="810" alt="image" src="https://github.com/user-attachments/assets/f8c3f2e0-7e5a-4059-8f9d-b17603287de5" />
+
+
+
+
+
