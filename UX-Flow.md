@@ -10,5 +10,10 @@ Displaying the layout of different pages on Check Mate
 
 ## AppScreens
 * **Sign up/ Login**
+
 ![image](https://github.com/user-attachments/assets/0a63602f-fcfa-4977-a7dd-e5f06fc34c15)
+
+
+![image](https://github.com/user-attachments/assets/1017e7db-9e73-43fe-89ec-0f8d5ee12d51)
+
 
