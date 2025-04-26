@@ -38,7 +38,32 @@ The backend of Check Mate is mostly handled by Firebase and Fire store. These so
 * **Fire base analytics**: Provides insights into app usage and user behavior, helping to track key metrics and improve user experience.
 
 ### User Authentication and Account Creation
-* **Purpose**: 
+* **Purpose**: Enable User's to login to the application
+* **Tools**: Firebase and Fire store Authentication
+  **Firebase Authentication**: 
+   * Verifies User's Identity and Takes Them right to our dashboard where they can see their account balance and transaction history. We Support Email 
+    or a google account as login. 
+
+   **Fire Store**
+   * Stores all user information and data which includes 
+    
+![image](https://github.com/user-attachments/assets/1014814c-7cba-478e-8e78-05b024c75674)
+
+![image](https://github.com/user-attachments/assets/8f89fef4-4498-464f-b149-ea8d48259d9f)
+
+![image](https://github.com/user-attachments/assets/48f074a7-4205-4b0d-a0c8-b688095d520c)
+
+![image](https://github.com/user-attachments/assets/3caa88eb-3582-445c-8e37-01c38bdeee4c)
+
+### Firebase Authentication
+Firebase analytics is the tools that allows us to collect user information and data which in turn allows us to store it in a document held on Firebase itself. It tracks User activity, how many widgets they've interacted with, what their retention in the app, what feature do they take a liking to. 
+
+### Interaction With Backend
+Our backend interacts with frontend by authenticating user information, then allowing them to access our application. Fire store stores user data in the backend with a document style format, and fire base analytics collect user information and Tell's us what features and liked and are not. 
+
+## Summary
+Checkmate's architecture is designed for scalability, maintainability, and ease of development. The frontend, built using Flutter Flow, offers a modular and visually consistent UI, while the backend, powered by Firebase, handles user authentication, data storage, and analytics. Together, these components deliver a seamless user experience and provide valuable insights into app performance.
+
 
 
 
