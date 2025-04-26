@@ -9,55 +9,55 @@ Displaying the layout of different pages on Check Mate
 ![image](https://github.com/user-attachments/assets/cedebf2a-9cb3-4c2a-8119-f51fd06653d2)
 
 ## App Screens
-* **Home Page**
+### **HomeScreen**
 
 
 <img width="179" alt="image" src="https://github.com/user-attachments/assets/fe79b407-a1c2-4f84-81c6-51e5eaed42e3" />
 
 
-* **Sign up/Login**
+###  **Sign up/Login**
 
 
 <img width="177" alt="image" src="https://github.com/user-attachments/assets/449f0c88-2446-440b-8142-3a40356d1853" />
 
 
-* **OnBoarding**
+###  **Onboarding**
 
 
 <img width="179" alt="image" src="https://github.com/user-attachments/assets/fd47295d-64a9-4aff-bb4d-25a02d538f9c" />
 
 
-* **DashBoard**
+###  **Dashboard**
 
 
 <img width="197" alt="dash_board" src="https://github.com/user-attachments/assets/2c7897ad-a241-49be-8be3-e7523b43db67" />
 
 
-* **Goal Page**
+###  **Goal Page**
 
 
 <img width="196" alt="image" src="https://github.com/user-attachments/assets/acd1f9e6-8263-4a6a-8cdb-65521cbfeced" />
 
 
-* **AI Insights Page**
+###  **AI Insights Page**
 
 
 <img width="179" alt="image" src="https://github.com/user-attachments/assets/48ee9fed-5272-4d73-9d0b-f3687964dfec" />
 
 
-* **NPS Survey**
+###  **NPS Survey**
 
 
 <img width="184" alt="image" src="https://github.com/user-attachments/assets/3361200c-aa58-40ee-b4ed-f25c903dae0f" />
 
 
-* **Bank DashBoard**
+###  **Bank DashBoard**
 
 
 <img width="183" alt="image" src="https://github.com/user-attachments/assets/35665b21-2323-4b9d-9961-c1e6b4f5294e" />
 
 
-* **Edit Goals**
+###  **Edit Goals**
 
 
 <img width="178" alt="image" src="https://github.com/user-attachments/assets/b712e5bd-ccf7-4b27-86fd-8e48a04484fa" />
