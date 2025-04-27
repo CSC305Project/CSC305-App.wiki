@@ -24,7 +24,7 @@ Role(Assistant) - You have no goals to complete as of right now.
 * Response Type - Text
 * Model Parameters - Default
 
-![image](https://github.com/user-attachments/assets/fc3ac186-d4fd-4866-a2cc-441c54a4ecd4)
+<img width="688" alt="image" src="https://github.com/user-attachments/assets/b67621a6-8a0b-4b28-b607-22f84b0f4ef0" />
 
 
 
