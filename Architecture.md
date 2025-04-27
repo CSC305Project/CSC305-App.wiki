@@ -47,11 +47,14 @@ The backend of Check Mate is mostly handled by Firebase and Fire store. These so
    **Fire Store**
    * Stores all user information and data which includes 
     
-![image](https://github.com/user-attachments/assets/1014814c-7cba-478e-8e78-05b024c75674)
+<img width="692" alt="image" src="https://github.com/user-attachments/assets/e7a95151-1541-4b7d-8ace-f9cdb69f219d" />
 
-![image](https://github.com/user-attachments/assets/8f89fef4-4498-464f-b149-ea8d48259d9f)
+<img width="687" alt="image" src="https://github.com/user-attachments/assets/2aa65845-d149-4223-8972-f920d12668b9" />
 
-![image](https://github.com/user-attachments/assets/48f074a7-4205-4b0d-a0c8-b688095d520c)
+<img width="689" alt="image" src="https://github.com/user-attachments/assets/3164a129-3021-40fb-802f-8ac26b61fb91" />
+
+<img width="689" alt="image" src="https://github.com/user-attachments/assets/3efc18bc-4183-44d6-aab1-af7d87506a80" />
+
 
 ![image](https://github.com/user-attachments/assets/3caa88eb-3582-445c-8e37-01c38bdeee4c)
 
