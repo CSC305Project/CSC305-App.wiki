@@ -129,6 +129,20 @@ Document IDs are typically auto generated or mapped from a unique transaction id
 * **Purpose**: This helps separate overall transaction totals (if bundled purchases exist) and individual item details for better financial analysis.
 
 ## JSON Schema
+### Users
 
+![image](https://github.com/user-attachments/assets/05abda5e-a12e-4057-af08-a8dd335af088)
+
+### Transactions
+
+![image](https://github.com/user-attachments/assets/e78eac76-a228-4d2f-9cfa-1f78bfdc2cd7)
+
+### Goals
+
+![image](https://github.com/user-attachments/assets/a55d81d3-450c-4ce2-945e-4776f7da553b)
+
+### NPS Response
+
+![image](https://github.com/user-attachments/assets/11ccc2e4-c8ff-48d4-8f8e-12a6c4a947da)
 
 
