@@ -55,9 +55,6 @@ The backend of Check Mate is mostly handled by Firebase and Fire store. These so
 
 <img width="689" alt="image" src="https://github.com/user-attachments/assets/3efc18bc-4183-44d6-aab1-af7d87506a80" />
 
-
-![image](https://github.com/user-attachments/assets/3caa88eb-3582-445c-8e37-01c38bdeee4c)
-
 ### Firebase Authentication
 Firebase analytics is the tools that allows us to collect user information and data which in turn allows us to store it in a document held on Firebase itself. It tracks User activity, how many widgets they've interacted with, what their retention in the app, what feature do they take a liking to. 
 
