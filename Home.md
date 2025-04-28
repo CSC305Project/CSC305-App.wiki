@@ -6,6 +6,7 @@
 * [Architecture](https://github.com/CSC305Project/CSC305-App/wiki/Architecture)
 * [DataBase Schema](https://github.com/CSC305Project/CSC305-App/wiki/DataBase-Schema)
 * [Metrics](https://github.com/CSC305Project/CSC305-App/wiki/Metrics)
+* [UX Flow](https://github.com/CSC305Project/CSC305-App/wiki/UX-Flow)
 
 ##  What is Check Mate?
 
