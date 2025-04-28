@@ -26,5 +26,8 @@ Role(Assistant) - You have no goals to complete as of right now.
 
 <img width="688" alt="image" src="https://github.com/user-attachments/assets/b67621a6-8a0b-4b28-b607-22f84b0f4ef0" />
 
+## Firebase Setup
+
+
 
 
