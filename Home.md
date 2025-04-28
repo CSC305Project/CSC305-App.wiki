@@ -2,7 +2,7 @@
 
 
 ## Checkmate Table of Contents
-* [API-Documentation] (API-Documentation)
+* [API-Document] (API-Document)
 
 ##  What is Check Mate?
 
