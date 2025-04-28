@@ -1,6 +1,10 @@
-Welcome to the CSC305-App wiki!
+# Welcome to the CSC305-App wiki!
 
-# What is Check Mate?
+
+## Checkmate Table of Contents
+* [API-Documentation] (API-Documentation)
+
+##  What is Check Mate?
 
 Check Mate is a financial application meant to help users make smart financial decisions when making a purchase so they can save money. It implements a goal tracker and a built in AI tool to give you suggestions when needed. Is buying that $2,000 T.V worth more than getting a new paint job for your car? Those type of financial decisions. Which one would benefit you better in the long run? 
 
