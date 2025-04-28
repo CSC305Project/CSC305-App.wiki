@@ -3,6 +3,7 @@
 
 ## Checkmate Table of Contents
 * [API Document](https://github.com/CSC305Project/CSC305-App/wiki/API-Document)
+* [Architecture](https://github.com/CSC305Project/CSC305-App/wiki/Architecture)
 
 ##  What is Check Mate?
 
