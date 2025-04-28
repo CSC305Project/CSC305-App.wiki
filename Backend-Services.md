@@ -69,8 +69,11 @@ CheckMate uses a structured Firestore database to manage critical user and app d
 - **Relationships**: Each goal is linked to a specific user.
 
 ---
-> This backend architecture ensures high security, personalization, and scalability for the CheckMate app, helping users make smarter financial decisions backed by their real data and AI intelligence.
+> This backend architecture ensures high security, personalization, and scalability for the Checkmate app, helping users make smarter financial decisions backed by their real data and AI intelligence.
 
-
+## Database Security
+Rules:
+* Write/Read Access
+* Read Access Control
 
 
