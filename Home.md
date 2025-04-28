@@ -2,7 +2,7 @@
 
 
 ## Checkmate Table of Contents
-* [API-Document] (API-Document)
+* [API Document](https://github.com/CSC305Project/CSC305-App/wiki/API-Document)
 
 ##  What is Check Mate?
 
