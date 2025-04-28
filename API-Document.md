@@ -27,7 +27,9 @@ Role(Assistant) - You have no goals to complete as of right now.
 <img width="688" alt="image" src="https://github.com/user-attachments/assets/b67621a6-8a0b-4b28-b607-22f84b0f4ef0" />
 
 ## Firebase Setup
+* Our Firebase setup for the AI Agent is just Vertex AI Setup. While vertex is running in firebase, our AI Agent will be able to receive and give responses. 
 
+![image](https://github.com/user-attachments/assets/43fd4697-ea09-4e45-ba32-7cff5a0fb6af)
 
 
 
