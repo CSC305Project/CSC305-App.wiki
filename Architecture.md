@@ -30,56 +30,6 @@ The frontend of our app communicates with the backend via API calls, firebase au
 
 ### Custom functions
 *addMonthExpenses - Function meant to track expenses when they are added into your transaction
-import 'dart:convert';
-import 'dart:math' as math;
-
-import 'package:flutter/material.dart';
-import 'package:google_fonts/google_fonts.dart';
-import 'package:intl/intl.dart';
-import 'package:timeago/timeago.dart' as timeago;
-import '/flutter_flow/custom_functions.dart';
-import '/flutter_flow/lat_lng.dart';
-import '/flutter_flow/place.dart';
-import '/flutter_flow/uploaded_file.dart';
-import '/backend/backend.dart';
-import 'package:cloud_firestore/cloud_firestore.dart';
-import '/backend/schema/structs/index.dart';
-import '/backend/schema/enums/enums.dart';
-import '/auth/firebase_auth/auth_util.dart';
-
-double? addMonthExpenses(List<TransactionsRecord> transactions) {
-  /// MODIFY CODE ONLY BELOW THIS LINE
-
-  final now = DateTime.now();
-  final currentYear = now.year;
-  final currentMonth = now.month;
-  double total = 0.0;
-
-  // If nothing was passed, return 0.
-  if (transactions == null) {
-    return 0.0;
-  }
-
-  // If the passed parameter is a list of TransactionsRecord, iterate through it.
-  for (final transaction in transactions) {
-    DateTime? createdDate;
-    // Convert createdTime to DateTime if needed.
-    if (transaction.createdTime is Timestamp) {
-      createdDate = (transaction.createdTime as Timestamp).toDate();
-    } else if (transaction.createdTime is DateTime) {
-      createdDate = transaction.createdTime as DateTime;
-    }
-    // Only add the amount if the transaction was created in the current month/year.
-    if (createdDate != null &&
-        createdDate.year == currentYear &&
-        createdDate.month == currentMonth) {
-      total += transaction.amount?.toDouble() ?? 0.0;
-    }
-  }
-
-  return total;
-
-}
 
 
 
