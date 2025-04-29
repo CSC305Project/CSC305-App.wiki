@@ -1,5 +1,6 @@
 # Welcome to the CSC305-App wiki!
 
+![image](https://github.com/user-attachments/assets/3ede2384-1b4c-49bf-adcb-3ac870d964d4)
 
 ## Checkmate Table of Contents
 * [API Document](https://github.com/CSC305Project/CSC305-App/wiki/API-Document)
